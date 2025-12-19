@@ -1,0 +1,19 @@
+{
+    "name": "closetgeek/stemdj",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Closetgeek\\Stemdj\\": "src/",
+        }
+    },
+    "authors": [
+        {
+            "name": "Jason Lester"
+        }
+    ],
+    "require": {
+        "react/react":  "^1.4.0",
+        "cboden/ratchet": "^0.4.4",
+        "evenement/evenement": "^3.0.2"
+    }
+}
